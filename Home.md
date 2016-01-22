@@ -33,10 +33,41 @@ Welcome to the Lab_Group_tn310
 </tr>
 <tr>
    <td>5</td>
+   <td>URASA JABIRI H</td>
+   <td>T/UDOM/2013//04804</td>
+   <td>BSc TE</td>
+</tr>
+<tr>
+   <td>6</td>
+   <td>JONAS FRANK</td>
+   <td>T/UDOM/2013/04828</td>
+   <td>BSc TE</td>
+</tr>
+<tr>
+   <td>7</td>
+   <td>ALENDWASEN ANDERSON</td>
+   <td>T/UDOM/2013/04776</td>
+   <td>BSc TE</td>
+</tr>
+<tr>
+   <td>8</td>
+   <td>KAJOLE, PRINCE </td>
+   <td>T/UDOM/2013/04831</td>
+   <td>BSc TE</td>
+</tr>
+<tr>
+   <td>9</td>
+   <td>KAMOGA, ELIAS L</td>
+   <td>T/UDOM/2013/04805</td>
+   <td>BSc TE</td>
+</tr>
+<tr>
+   <td>10</td>
    <td>KIRIA GODFREY</td>
    <td>T/UDOM/2013/04822</td>
    <td>BSc TE</td>
 </tr>
+
  
 </table>
 ## Lab assignments done!  [here] (work)
