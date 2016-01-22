@@ -2,10 +2,10 @@ Welcome to the Lab_Group_tn310
 # Participants
 <table>
 <tr bgcolor="#FF0000">
-   <td>S/N</td>
-   <td>NAME</td>
-   <td>REG NO</td>
-   <td>DEGREE PROG</td>
+   <td><b>S/N</b></td>
+   <td><b>NAME</b></td>
+   <td><b>REG NO</td>
+   <td><b>DEGREE PROG</td>
 </tr>
 <tr>
    <td>1</td>
