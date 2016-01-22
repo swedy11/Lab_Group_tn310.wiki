@@ -1,1 +1,1 @@
-<p><text-align: center>swedy&copy; 2016</center><p>
+<p><center>swedy&copy; 2016</center><p>
